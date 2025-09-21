@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Beneficios para Estudiantes del ITM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="js/main.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body class="gradient-bg">
+
+<!-- Mobile Header -->
+<header id="mobile-header" class="lg:hidden fixed top-0 left-0 right-0 bg-slate-900/80 backdrop-blur-sm shadow-lg z-50">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+        <h1 class="text-white font-bold text-lg">Guía de Beneficios ITM</h1>
+        <button id="toc-toggle" class="p-2 rounded-md text-slate-300 hover:bg-slate-700 hover:text-white focus:outline-none">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+    </div>
+</header>
+
+<!-- Mobile TOC Modal -->
+<div id="mobile-toc" class="hidden fixed inset-0 bg-slate-900/95 z-40 lg:hidden">
+    <nav class="mt-20 px-6 py-4 h-full overflow-y-auto">
+        <h2 class="text-white text-xl font-bold mb-4">Tabla de Contenido</h2>
+        <ul class="space-y-2" id="mobile-toc-list">
+            <!-- Mobile TOC items will be injected here by JS -->
+        </ul>
+    </nav>
+</div>
+
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="lg:flex lg:gap-8">
+        <!-- Table of Contents - Desktop (Sticky & Collapsible Sidebar) -->
+        <aside id="desktop-toc-container" class="hidden lg:block w-72 py-12 flex-shrink-0">
+            <nav class="sticky top-10 h-[calc(100vh-5rem)] flex flex-col">
+                <div id="toc-header" class="flex justify-between items-center mb-4 transition-opacity duration-300">
+                    <h2 class="text-xl font-bold text-white">Contenido</h2>
+                    <button id="collapse-toc-btn" title="Colapsar menú" class="p-2 rounded-md hover:bg-slate-700 transition-colors">
+                        <svg class="w-6 h-6 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 19l-7-7 7-7m8 14l-7-7 7-7"></path></svg>
+                    </button>
+                </div>
+                <button id="expand-toc-btn" title="Expandir menú" class="hidden p-2 rounded-md hover:bg-slate-700 transition-colors">
+                    <svg class="w-6 h-6 text-slate-400 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 5l7 7-7 7M5 5l7 7-7 7"></path></svg>
+                </button>
+                <ul id="desktop-toc" class="space-y-1 overflow-y-auto flex-grow transition-opacity duration-300">
+                    <!-- Desktop TOC items will be injected here by JS -->
+                </ul>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="w-full py-12 lg:pt-16">
+            <!-- Hero Section -->
+            <header class="text-center mb-16">
+                <h1 class="text-4xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Guía Definitiva de Beneficios para Estudiantes</h1>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-solid-primary">Tecnológico de Morelia</h2>
+            </header>
+
+            <!-- Introduction -->
+            <div class="bg-slate-800/50 p-6 rounded-2xl mb-12 border border-slate-700">
+                <h2 class="text-2xl font-bold text-white mb-3">Tu Correo Institucional: La Llave Maestra para tu Éxito</h2>
+                <p class="text-slate-300 leading-relaxed">
+                    Este manual revela todos los beneficios a los que puedes acceder como Pony. Tu cuenta
+                    <code class="bg-slate-700 text-[var(--color-primary)] px-2 py-1 rounded-md text-sm">l&lt;no control&gt;@morelia.tecnm.mx</code>
+                    y tu credencial son recursos de gran valor que te abren puertas a herramientas y servicios valorados en miles de dólares.
+                    La guía está diseñada para que encuentres rápidamente lo más relevante para ti y se actualizará constantemente, esto conforme se firmen nuevos convenios
+                    o se descubran más beneficios.
+                    <br><br>¿Tienes sugerencias, dudas o conoces algún beneficio que no aparece aquí? ¡Haznoslo saber! 🫶
+                </p>
+            </div>
+
+            <!-- Sections will be injected here by JS -->
+            <div id="main-content" class="space-y-12"></div>
+
+            <!-- Conclusion -->
+            <div class="bg-slate-900/40 rounded-3xl p-4 sm:p-6 mt-12">
+                <section id="conclusion" class="bg-slate-800/50 p-8 rounded-2xl border border-slate-700">
+                    <h2 class="text-3xl font-bold text-white mb-4">Estrategia para Maximizar tu Potencial</h2>
+                    <p class="text-slate-300 mb-6">Esta guía es una herramienta de acción. El valor que puedes obtener como estudiante es inmenso, pero depende de tu proactividad. El camino es claro:</p>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-green-400 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            <div>
+                                <h3 class="font-semibold text-white">Activa lo Fundamental</h3>
+                                <p class="text-slate-400">Empieza con Microsoft 365, Notion y, sobre todo, activa Google AI Pro inmediatamente antes de su fecha límite.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-[var(--color-primary)] mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                            <div>
+                                <h3 class="font-semibold text-white">Domina las Herramientas Profesionales</h3>
+                                <p class="text-slate-400">Identifica el software clave para tu carrera y dedícale tiempo. Esto diferenciará radicalmente a un egresado en el mercado laboral.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-yellow-400 mr-3 mt-1 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 9V7a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2m2 4h10a2 2 0 002-2v-6a2 2 0 00-2-2H9a2 2 0 00-2 2v6a2 2 0 002 2zm7-5a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <div>
+                                <h3 class="font-semibold text-white">Ahorra de Forma Inteligente</h3>
+                                <p class="text-slate-400">Convierte el uso de los descuentos en un hábito.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <p class="mt-8 text-center text-slate-400 italic">La etapa universitaria es un período limitado con un potencial ilimitado. ¡Aprovéchalo!</p>
+                </section>
+            </div>
+
+            <footer class="text-center py-8 text-slate-500 text-sm">
+                <p>Guía creada con ❤️ por y para la comunidad Pony</p>
+            </footer>
+
+        </main>
+    </div>
+</div>
+</body>
+</html>
+

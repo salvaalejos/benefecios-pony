@@ -1,0 +1,95 @@
+:root {
+    --color-primary: #0ea5e9; /* Azul Cielo (Sky-500) */
+    --color-secondary: #ec4899; /* Magenta vivo */
+    --color-urgent: #facc15; /* Amarillo vivo */
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #0f172a; /* Azul noche más oscuro */
+    color: #cbd5e1;
+}
+
+#main-content img {
+    max-height: 250px; /* o el tamaño que prefieras */
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto; /* opcional: centra la imagen */
+}
+
+
+.gradient-bg {
+    background-image: radial-gradient(at 27% 37%, hsla(199, 90%, 50%, 0.15) 0px, transparent 50%), radial-gradient(at 97% 21%, hsla(328, 82%, 62%, 0.2) 0px, transparent 50%), radial-gradient(at 52% 99%, hsla(355, 98%, 76%, 0.1) 0px, transparent 50%);
+}
+
+.toc-link.active {
+    background-color: var(--color-primary);
+    color: #ffffff;
+    font-weight: 700;
+    transform: translateX(5px);
+}
+
+/* Reemplazo de degradado por color sólido */
+.text-solid-primary {
+    color: var(--color-primary);
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #1e2b47;
+}
+::-webkit-scrollbar-thumb {
+    background-color: var(--color-primary);
+    border-radius: 10px;
+    border: 2px solid #1e2b47;
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-secondary);
+}
+
+/* --- TOC Collapse/Expand Styles --- */
+#desktop-toc-container, main {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#desktop-toc-container.is-collapsed {
+    width: 5rem; /* 80px */
+}
+
+#desktop-toc-container.is-collapsed #toc-header,
+#desktop-toc-container.is-collapsed #desktop-toc {
+    opacity: 0;
+    visibility: hidden;
+}
+
+#desktop-toc-container:not(.is-collapsed) #expand-toc-btn {
+    display: none;
+}
+
+#desktop-toc-container.is-collapsed #collapse-toc-btn {
+    display: none;
+}
+
+#desktop-toc-container.is-collapsed #expand-toc-btn {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+/* Prevent horizontal scrollbar on TOC list */
+#desktop-toc {
+    overflow-x: hidden;
+    padding-right: 0.5rem; /* pr-2 */
+}
+
+#mobile-toc-list {
+    padding-right: 0.5rem; /* pr-2 */
+}
